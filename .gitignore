@@ -1,0 +1,20 @@
+# Entorno de Python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Archivos que genera Spark en local
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Datos de la ejecución local (crudos y exports de prueba); los CSV finales van en data/exports
+datos/
+data/raw/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Binarios de Hadoop para Windows (se descargan aparte)
+hadoop/

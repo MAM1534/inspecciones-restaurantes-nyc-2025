@@ -1,0 +1,8 @@
+pyspark==3.5.3
+pandas>=2.0,<3
+pyarrow
+requests
+setuptools          # PySpark 3.5 usa distutils, que se eliminó en Python 3.12
+ipykernel
+# opcional, solo si cambias USAR_DELTA = True:
+# delta-spark==3.2.1

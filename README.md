@@ -2,8 +2,8 @@
 
 **Tópicos de Big Data · Proyecto 3er Parcial · Universidad La Salle Bajío · Ago–Dic 2026**
 
-**Integrantes:** [Integrante 1] · [Integrante 2] · [Integrante 3] · [Integrante 4]
-**Docente:** [Nombre del docente]
+**Integrantes:** Litza Fernanda Ladrilleros Torres · Diana Paola Andrade Guevara
+**Docente:** María Lizette López Muñoz
 
 ## Problema
 ¿Cómo se distribuyeron las inspecciones y las infracciones sanitarias de restaurantes de Nueva York durante 2025?

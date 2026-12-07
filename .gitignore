@@ -18,3 +18,7 @@ Thumbs.db
 
 # Binarios de Hadoop para Windows (se descargan aparte)
 hadoop/
+
+# Tableau: archivos temporales y borrador viejo (el bueno es tableau/*.twbx)
+*.twbr
+/dashboard.twb

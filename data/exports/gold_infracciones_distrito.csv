@@ -1,0 +1,172 @@
+﻿distrito,mes,infracciones,criticidad,mes_nombre
+STATEN ISLAND,2025-01-01,59,No crítica,Enero
+QUEENS,2025-08-01,938,No crítica,Agosto
+BRONX,2025-08-01,295,Crítica,Agosto
+STATEN ISLAND,2025-04-01,76,No crítica,Abril
+BROOKLYN,2025-12-01,1195,Crítica,Diciembre
+QUEENS,2025-03-01,838,No crítica,Marzo
+BRONX,2025-02-01,303,No crítica,Febrero
+MANHATTAN,2025-11-01,1030,No crítica,Noviembre
+STATEN ISLAND,2025-10-01,154,Crítica,Octubre
+BROOKLYN,2025-01-01,755,Crítica,Enero
+MANHATTAN,2025-09-01,9,No aplica,Septiembre
+MANHATTAN,2025-08-01,23,No aplica,Agosto
+QUEENS,2025-12-01,17,No aplica,Diciembre
+BROOKLYN,2025-04-01,21,No aplica,Abril
+BROOKLYN,2025-11-01,21,No aplica,Noviembre
+STATEN ISLAND,2025-11-01,81,No crítica,Noviembre
+BROOKLYN,2025-12-01,19,No aplica,Diciembre
+BRONX,2025-01-01,6,No aplica,Enero
+MANHATTAN,2025-04-01,13,No aplica,Abril
+BROOKLYN,2025-09-01,7,No aplica,Septiembre
+QUEENS,2025-07-01,835,No crítica,Julio
+QUEENS,2025-09-01,895,No crítica,Septiembre
+QUEENS,2025-10-01,901,No crítica,Octubre
+MANHATTAN,2025-12-01,1576,Crítica,Diciembre
+BROOKLYN,2025-07-01,833,No crítica,Julio
+MANHATTAN,2025-06-01,1055,No crítica,Junio
+MANHATTAN,2025-08-01,1299,Crítica,Agosto
+STATEN ISLAND,2025-03-01,77,Crítica,Marzo
+MANHATTAN,2025-01-01,1162,No crítica,Enero
+QUEENS,2025-07-01,8,No aplica,Julio
+STATEN ISLAND,2025-11-01,112,Crítica,Noviembre
+MANHATTAN,2025-06-01,1186,Crítica,Junio
+BRONX,2025-04-01,377,Crítica,Abril
+MANHATTAN,2025-09-01,1201,No crítica,Septiembre
+BRONX,2025-09-01,394,Crítica,Septiembre
+STATEN ISLAND,2025-08-01,93,No crítica,Agosto
+MANHATTAN,2025-08-01,1190,No crítica,Agosto
+BRONX,2025-12-01,400,No crítica,Diciembre
+QUEENS,2025-03-01,15,No aplica,Marzo
+STATEN ISLAND,2025-09-01,1,No aplica,Septiembre
+QUEENS,2025-08-01,1105,Crítica,Agosto
+MANHATTAN,2025-04-01,1456,Crítica,Abril
+BRONX,2025-01-01,390,No crítica,Enero
+BRONX,2025-05-01,333,No crítica,Mayo
+STATEN ISLAND,2025-09-01,132,No crítica,Septiembre
+BRONX,2025-06-01,224,No crítica,Junio
+BRONX,2025-02-01,3,No aplica,Febrero
+QUEENS,2025-08-01,13,No aplica,Agosto
+MANHATTAN,2025-07-01,1568,Crítica,Julio
+QUEENS,2025-12-01,1211,No crítica,Diciembre
+BRONX,2025-11-01,254,No crítica,Noviembre
+QUEENS,2025-04-01,843,No crítica,Abril
+BROOKLYN,2025-06-01,751,Crítica,Junio
+BRONX,2025-10-01,356,No crítica,Octubre
+MANHATTAN,2025-03-01,22,No aplica,Marzo
+STATEN ISLAND,2025-10-01,1,No aplica,Octubre
+BROOKLYN,2025-08-01,9,No aplica,Agosto
+BRONX,2025-04-01,4,No aplica,Abril
+QUEENS,2025-02-01,740,No crítica,Febrero
+MANHATTAN,2025-11-01,1106,Crítica,Noviembre
+QUEENS,2025-05-01,1040,Crítica,Mayo
+BROOKLYN,2025-06-01,634,No crítica,Junio
+MANHATTAN,2025-10-01,1294,No crítica,Octubre
+BROOKLYN,2025-10-01,1084,Crítica,Octubre
+BRONX,2025-08-01,239,No crítica,Agosto
+QUEENS,2025-01-01,13,No aplica,Enero
+STATEN ISLAND,2025-05-01,136,Crítica,Mayo
+QUEENS,2025-04-01,15,No aplica,Abril
+MANHATTAN,2025-02-01,21,No aplica,Febrero
+BROOKLYN,2025-01-01,5,No aplica,Enero
+BRONX,2025-11-01,2,No aplica,Noviembre
+MANHATTAN,2025-10-01,1473,Crítica,Octubre
+QUEENS,2025-03-01,1023,Crítica,Marzo
+BRONX,2025-09-01,294,No crítica,Septiembre
+BRONX,2025-11-01,292,Crítica,Noviembre
+MANHATTAN,2025-12-01,1448,No crítica,Diciembre
+QUEENS,2025-11-01,16,No aplica,Noviembre
+BROOKLYN,2025-06-01,5,No aplica,Junio
+BRONX,2025-03-01,1,No aplica,Marzo
+BRONX,2025-01-01,458,Crítica,Enero
+QUEENS,2025-02-01,832,Crítica,Febrero
+BRONX,2025-03-01,287,No crítica,Marzo
+MANHATTAN,2025-02-01,924,Crítica,Febrero
+STATEN ISLAND,2025-07-01,86,No crítica,Julio
+BRONX,2025-05-01,357,Crítica,Mayo
+STATEN ISLAND,2025-12-01,135,No crítica,Diciembre
+MANHATTAN,2025-07-01,17,No aplica,Julio
+MANHATTAN,2025-11-01,17,No aplica,Noviembre
+QUEENS,2025-02-01,9,No aplica,Febrero
+MANHATTAN,2025-12-01,24,No aplica,Diciembre
+BRONX,2025-07-01,2,No aplica,Julio
+QUEENS,2025-10-01,1069,Crítica,Octubre
+QUEENS,2025-11-01,971,Crítica,Noviembre
+BROOKLYN,2025-12-01,1017,No crítica,Diciembre
+QUEENS,2025-06-01,856,Crítica,Junio
+QUEENS,2025-01-01,811,No crítica,Enero
+BROOKLYN,2025-01-01,731,No crítica,Enero
+BRONX,2025-12-01,460,Crítica,Diciembre
+STATEN ISLAND,2025-08-01,130,Crítica,Agosto
+STATEN ISLAND,2025-01-01,71,Crítica,Enero
+STATEN ISLAND,2025-02-01,61,Crítica,Febrero
+BRONX,2025-09-01,4,No aplica,Septiembre
+BROOKLYN,2025-03-01,4,No aplica,Marzo
+BRONX,2025-05-01,6,No aplica,Mayo
+BRONX,2025-06-01,5,No aplica,Junio
+BROOKLYN,2025-03-01,755,Crítica,Marzo
+BRONX,2025-02-01,343,Crítica,Febrero
+MANHATTAN,2025-03-01,1181,No crítica,Marzo
+BROOKLYN,2025-05-01,706,No crítica,Mayo
+STATEN ISLAND,2025-06-01,75,Crítica,Junio
+BROOKLYN,2025-09-01,744,No crítica,Septiembre
+BROOKLYN,2025-11-01,960,No crítica,Noviembre
+QUEENS,2025-06-01,742,No crítica,Junio
+BRONX,2025-07-01,306,No crítica,Julio
+STATEN ISLAND,2025-06-01,53,No crítica,Junio
+QUEENS,2025-06-01,2,No aplica,Junio
+QUEENS,2025-04-01,1073,Crítica,Abril
+STATEN ISLAND,2025-12-01,158,Crítica,Diciembre
+BROOKLYN,2025-09-01,807,Crítica,Septiembre
+MANHATTAN,2025-06-01,8,No aplica,Junio
+BROOKLYN,2025-02-01,7,No aplica,Febrero
+STATEN ISLAND,2025-04-01,3,No aplica,Abril
+STATEN ISLAND,2025-11-01,1,No aplica,Noviembre
+BROOKLYN,2025-04-01,710,No crítica,Abril
+BROOKLYN,2025-08-01,1029,Crítica,Agosto
+BRONX,2025-06-01,245,Crítica,Junio
+BROOKLYN,2025-05-01,8,No aplica,Mayo
+BROOKLYN,2025-07-01,5,No aplica,Julio
+BROOKLYN,2025-10-01,12,No aplica,Octubre
+BROOKLYN,2025-02-01,572,No crítica,Febrero
+STATEN ISLAND,2025-04-01,97,Crítica,Abril
+BROOKLYN,2025-04-01,801,Crítica,Abril
+QUEENS,2025-09-01,929,Crítica,Septiembre
+BROOKLYN,2025-11-01,995,Crítica,Noviembre
+BROOKLYN,2025-03-01,661,No crítica,Marzo
+MANHATTAN,2025-03-01,1299,Crítica,Marzo
+STATEN ISLAND,2025-10-01,102,No crítica,Octubre
+STATEN ISLAND,2025-09-01,184,Crítica,Septiembre
+QUEENS,2025-05-01,11,No aplica,Mayo
+MANHATTAN,2025-10-01,19,No aplica,Octubre
+BROOKLYN,2025-07-01,955,Crítica,Julio
+MANHATTAN,2025-02-01,890,No crítica,Febrero
+MANHATTAN,2025-05-01,1158,Crítica,Mayo
+QUEENS,2025-12-01,1348,Crítica,Diciembre
+BROOKLYN,2025-05-01,819,Crítica,Mayo
+STATEN ISLAND,2025-07-01,116,Crítica,Julio
+QUEENS,2025-11-01,871,No crítica,Noviembre
+BRONX,2025-04-01,313,No crítica,Abril
+BROOKLYN,2025-02-01,586,Crítica,Febrero
+STATEN ISLAND,2025-03-01,53,No crítica,Marzo
+QUEENS,2025-10-01,14,No aplica,Octubre
+MANHATTAN,2025-05-01,12,No aplica,Mayo
+BRONX,2025-12-01,4,No aplica,Diciembre
+QUEENS,2025-05-01,821,No crítica,Mayo
+MANHATTAN,2025-07-01,1332,No crítica,Julio
+QUEENS,2025-07-01,1025,Crítica,Julio
+BRONX,2025-10-01,444,Crítica,Octubre
+MANHATTAN,2025-04-01,1255,No crítica,Abril
+BROOKLYN,2025-08-01,878,No crítica,Agosto
+MANHATTAN,2025-09-01,1430,Crítica,Septiembre
+STATEN ISLAND,2025-05-01,89,No crítica,Mayo
+BRONX,2025-03-01,321,Crítica,Marzo
+STATEN ISLAND,2025-02-01,47,No crítica,Febrero
+BRONX,2025-08-01,3,No aplica,Agosto
+QUEENS,2025-01-01,943,Crítica,Enero
+MANHATTAN,2025-05-01,1133,No crítica,Mayo
+BRONX,2025-07-01,375,Crítica,Julio
+BROOKLYN,2025-10-01,919,No crítica,Octubre
+MANHATTAN,2025-01-01,1196,Crítica,Enero
+MANHATTAN,2025-01-01,26,No aplica,Enero
+QUEENS,2025-09-01,15,No aplica,Septiembre
